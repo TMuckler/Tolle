@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "description": "Bible book names and aliases recognized by Theos. Book IDs match the translation JSON exports.",
+  "description": "Bible book names and aliases. Book IDs match the translation JSON exports.",
   "matchingRules": [
     "Case-insensitive.",
     "Spaces, periods and other non-alphanumeric characters are ignored after ordinal normalization.",
