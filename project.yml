@@ -1,0 +1,86 @@
+name: Tolle
+options:
+  bundleIdPrefix: com.tmuckler
+  deploymentTarget:
+    macOS: '26.0'
+packages:
+  ZIPFoundation:
+    url: https://github.com/weichsel/ZIPFoundation.git
+    from: 0.9.20
+settings:
+  base:
+    SWIFT_VERSION: '6.0'
+    MACOSX_DEPLOYMENT_TARGET: '26.0'
+    CODE_SIGN_IDENTITY: '-'
+    CODE_SIGN_STYLE: Automatic
+    ENABLE_HARDENED_RUNTIME: YES
+    ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    PRODUCT_NAME: Tolle
+    SWIFT_STRICT_CONCURRENCY: complete
+targets:
+  Tolle:
+    type: application
+    platform: macOS
+    sources:
+      - path: Tolle
+        excludes: [Resources, Info.plist, Tolle.entitlements]
+      - path: Tolle/Resources
+        buildPhase: resources
+      - path: Resources
+        type: folder
+        buildPhase: resources
+    preBuildScripts:
+      - name: Build Bible Verse Index
+        script: python3 "$SRCROOT/Scripts/generate-bible-index.py"
+        inputFiles:
+          - $(SRCROOT)/Resources/Bibles/KJV.json
+          - $(SRCROOT)/Resources/Bibles/BSB.json
+          - $(SRCROOT)/Scripts/generate-bible-index.py
+          - $(SRCROOT)/Resources/BibleBooks.json
+        outputFiles:
+          - $(SRCROOT)/Resources/BibleVerseIndex.json
+        basedOnDependencyAnalysis: true
+    info:
+      path: Tolle/Info.plist
+      properties:
+        CFBundleDisplayName: $(PRODUCT_NAME)
+        CFBundleName: $(PRODUCT_NAME)
+        LSApplicationCategoryType: public.app-category.books
+        CFBundleDocumentTypes:
+          - CFBundleTypeName: EPUB Book
+            CFBundleTypeRole: Viewer
+            LSHandlerRank: Alternate
+            LSItemContentTypes: [org.idpf.epub-container]
+        UTImportedTypeDeclarations:
+          - UTTypeIdentifier: org.idpf.epub-container
+            UTTypeDescription: EPUB Book
+            UTTypeConformsTo: [public.data, public.content]
+            UTTypeTagSpecification:
+              public.filename-extension: [epub]
+              public.mime-type: application/epub+zip
+    entitlements:
+      path: Tolle/Tolle.entitlements
+      properties:
+        com.apple.security.app-sandbox: true
+        com.apple.security.network.client: true
+        com.apple.security.files.user-selected.read-write: true
+        com.apple.security.files.bookmarks.app-scope: true
+    dependencies:
+      - package: ZIPFoundation
+  TolleTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources: [TolleTests]
+    dependencies:
+      - target: Tolle
+    settings:
+      PRODUCT_NAME: TolleTests
+      GENERATE_INFOPLIST_FILE: YES
+schemes:
+  Tolle:
+    build:
+      targets:
+        Tolle: all
+        TolleTests: [test]
+    test:
+      targets: [TolleTests]

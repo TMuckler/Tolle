@@ -1,0 +1,38 @@
+{
+  "requireCapitalAndChapterVerse": [
+    "Is",
+    "Am",
+    "So",
+    "Son",
+    "Song",
+    "Job",
+    "Mark",
+    "Acts",
+    "Act",
+    "Re",
+    "Ex",
+    "Es",
+    "Ne",
+    "La",
+    "Da",
+    "Ho",
+    "Na",
+    "Mr",
+    "Pr",
+    "Ga",
+    "Ge",
+    "De",
+    "Le",
+    "Co",
+    "Ti",
+    "Jon",
+    "Joe",
+    "Mar",
+    "Jud",
+    "Phi"
+  ],
+  "romanOnePlusSingleLetter": true,
+  "chapterOnlyAliases": [
+    "Ps"
+  ]
+}

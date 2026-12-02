@@ -1,0 +1,977 @@
+{
+  "schemaVersion": 1,
+  "description": "Bible book names and aliases recognized by Theos. Book IDs match the translation JSON exports.",
+  "matchingRules": [
+    "Case-insensitive.",
+    "Spaces, periods and other non-alphanumeric characters are ignored after ordinal normalization.",
+    "Roman numerals I, II and III followed by whitespace before a book name normalize to 1, 2 and 3.",
+    "Leading First, Second and Third normalize to 1, 2 and 3.",
+    "Compact numbered forms such as 1Cor match their spaced aliases."
+  ],
+  "books": [
+    {
+      "id": "GEN",
+      "name": "Genesis",
+      "aliases": [
+        "GEN",
+        "Genesis",
+        "Ge",
+        "Gen",
+        "Gn"
+      ]
+    },
+    {
+      "id": "EXO",
+      "name": "Exodus",
+      "aliases": [
+        "EXO",
+        "Exodus",
+        "Ex",
+        "Exo",
+        "Exod"
+      ]
+    },
+    {
+      "id": "LEV",
+      "name": "Leviticus",
+      "aliases": [
+        "LEV",
+        "Leviticus",
+        "Le",
+        "Lev",
+        "Lv"
+      ]
+    },
+    {
+      "id": "NUM",
+      "name": "Numbers",
+      "aliases": [
+        "NUM",
+        "Numbers",
+        "Nb",
+        "Nm",
+        "Nu",
+        "Num"
+      ]
+    },
+    {
+      "id": "DEU",
+      "name": "Deuteronomy",
+      "aliases": [
+        "DEU",
+        "Deuteronomy",
+        "De",
+        "Deu",
+        "Deut",
+        "Dt"
+      ]
+    },
+    {
+      "id": "JOS",
+      "name": "Joshua",
+      "aliases": [
+        "JOS",
+        "Joshua",
+        "Jos",
+        "Josh",
+        "Jsh"
+      ]
+    },
+    {
+      "id": "JDG",
+      "name": "Judges",
+      "aliases": [
+        "JDG",
+        "Judges",
+        "Jdg",
+        "Jdgs",
+        "Jg",
+        "Judg"
+      ]
+    },
+    {
+      "id": "RUT",
+      "name": "Ruth",
+      "aliases": [
+        "RUT",
+        "Ruth",
+        "Rth",
+        "Ru",
+        "Rut"
+      ]
+    },
+    {
+      "id": "1SA",
+      "name": "1 Samuel",
+      "aliases": [
+        "1SA",
+        "1 Samuel",
+        "1 S",
+        "1 Sa",
+        "1 Sam",
+        "1 Sm",
+        "1st S",
+        "1st Sa",
+        "1st Sam",
+        "1st Samuel",
+        "1st Sm",
+        "First S",
+        "First Sa",
+        "First Sam",
+        "First Samuel",
+        "First Sm",
+        "I S",
+        "I Sa",
+        "I Sam",
+        "I Samuel",
+        "I Sm"
+      ]
+    },
+    {
+      "id": "2SA",
+      "name": "2 Samuel",
+      "aliases": [
+        "2SA",
+        "2 Samuel",
+        "2 S",
+        "2 Sa",
+        "2 Sam",
+        "2 Sm",
+        "2nd S",
+        "2nd Sa",
+        "2nd Sam",
+        "2nd Samuel",
+        "2nd Sm",
+        "II S",
+        "II Sa",
+        "II Sam",
+        "II Samuel",
+        "II Sm",
+        "Second S",
+        "Second Sa",
+        "Second Sam",
+        "Second Samuel",
+        "Second Sm"
+      ]
+    },
+    {
+      "id": "1KI",
+      "name": "1 Kings",
+      "aliases": [
+        "1KI",
+        "1 Kings",
+        "1 K",
+        "1 Kgs",
+        "1 Ki",
+        "1 Kin",
+        "1st K",
+        "1st Kgs",
+        "1st Ki",
+        "1st Kin",
+        "1st Kings",
+        "First K",
+        "First Kgs",
+        "First Ki",
+        "First Kin",
+        "First Kings",
+        "I K",
+        "I Kgs",
+        "I Ki",
+        "I Kin",
+        "I Kings"
+      ]
+    },
+    {
+      "id": "2KI",
+      "name": "2 Kings",
+      "aliases": [
+        "2KI",
+        "2 Kings",
+        "2 K",
+        "2 Kgs",
+        "2 Ki",
+        "2 Kin",
+        "2nd K",
+        "2nd Kgs",
+        "2nd Ki",
+        "2nd Kin",
+        "2nd Kings",
+        "II K",
+        "II Kgs",
+        "II Ki",
+        "II Kin",
+        "II Kings",
+        "Second K",
+        "Second Kgs",
+        "Second Ki",
+        "Second Kin",
+        "Second Kings"
+      ]
+    },
+    {
+      "id": "1CH",
+      "name": "1 Chronicles",
+      "aliases": [
+        "1CH",
+        "1 Chronicles",
+        "1 Ch",
+        "1 Chr",
+        "1 Chron",
+        "1st Ch",
+        "1st Chr",
+        "1st Chron",
+        "1st Chronicles",
+        "First Ch",
+        "First Chr",
+        "First Chron",
+        "First Chronicles",
+        "I Ch",
+        "I Chr",
+        "I Chron",
+        "I Chronicles"
+      ]
+    },
+    {
+      "id": "2CH",
+      "name": "2 Chronicles",
+      "aliases": [
+        "2CH",
+        "2 Chronicles",
+        "2 Ch",
+        "2 Chr",
+        "2 Chron",
+        "2nd Ch",
+        "2nd Chr",
+        "2nd Chron",
+        "2nd Chronicles",
+        "II Ch",
+        "II Chr",
+        "II Chron",
+        "II Chronicles",
+        "Second Ch",
+        "Second Chr",
+        "Second Chron",
+        "Second Chronicles"
+      ]
+    },
+    {
+      "id": "EZR",
+      "name": "Ezra",
+      "aliases": [
+        "EZR",
+        "Ezra",
+        "Ez",
+        "Ezr"
+      ]
+    },
+    {
+      "id": "NEH",
+      "name": "Nehemiah",
+      "aliases": [
+        "NEH",
+        "Nehemiah",
+        "Ne",
+        "Neh"
+      ]
+    },
+    {
+      "id": "EST",
+      "name": "Esther",
+      "aliases": [
+        "EST",
+        "Esther",
+        "Es",
+        "Est",
+        "Esth"
+      ]
+    },
+    {
+      "id": "JOB",
+      "name": "Job",
+      "aliases": [
+        "JOB",
+        "Job",
+        "Jb"
+      ]
+    },
+    {
+      "id": "PSA",
+      "name": "Psalms",
+      "aliases": [
+        "PSA",
+        "Psalms",
+        "Ps",
+        "Psa",
+        "Psalm",
+        "Pslm",
+        "Psm",
+        "Pss"
+      ]
+    },
+    {
+      "id": "PRO",
+      "name": "Proverbs",
+      "aliases": [
+        "PRO",
+        "Proverbs",
+        "Pr",
+        "Pro",
+        "Prov",
+        "Prv"
+      ]
+    },
+    {
+      "id": "ECC",
+      "name": "Ecclesiastes",
+      "aliases": [
+        "ECC",
+        "Ecclesiastes",
+        "Ec",
+        "Ecc",
+        "Eccl",
+        "Eccle",
+        "Eccles",
+        "Qoh"
+      ]
+    },
+    {
+      "id": "SNG",
+      "name": "Song of Songs",
+      "aliases": [
+        "SNG",
+        "Song of Songs",
+        "Cant",
+        "Canticle of Canticles",
+        "Canticles",
+        "SOS",
+        "So",
+        "Son",
+        "Song",
+        "Song of Solomon"
+      ]
+    },
+    {
+      "id": "ISA",
+      "name": "Isaiah",
+      "aliases": [
+        "ISA",
+        "Isaiah",
+        "Is",
+        "Isa"
+      ]
+    },
+    {
+      "id": "JER",
+      "name": "Jeremiah",
+      "aliases": [
+        "JER",
+        "Jeremiah",
+        "Je",
+        "Jer",
+        "Jr"
+      ]
+    },
+    {
+      "id": "LAM",
+      "name": "Lamentations",
+      "aliases": [
+        "LAM",
+        "Lamentations",
+        "La",
+        "Lam"
+      ]
+    },
+    {
+      "id": "EZK",
+      "name": "Ezekiel",
+      "aliases": [
+        "EZK",
+        "Ezekiel",
+        "Eze",
+        "Ezek",
+        "Ezk"
+      ]
+    },
+    {
+      "id": "DAN",
+      "name": "Daniel",
+      "aliases": [
+        "DAN",
+        "Daniel",
+        "Da",
+        "Dan",
+        "Dn"
+      ]
+    },
+    {
+      "id": "HOS",
+      "name": "Hosea",
+      "aliases": [
+        "HOS",
+        "Hosea",
+        "Ho",
+        "Hos"
+      ]
+    },
+    {
+      "id": "JOL",
+      "name": "Joel",
+      "aliases": [
+        "JOL",
+        "Joel",
+        "Jl",
+        "Joe"
+      ]
+    },
+    {
+      "id": "AMO",
+      "name": "Amos",
+      "aliases": [
+        "AMO",
+        "Amos",
+        "Am",
+        "Amo"
+      ]
+    },
+    {
+      "id": "OBA",
+      "name": "Obadiah",
+      "aliases": [
+        "OBA",
+        "Obadiah",
+        "Ob",
+        "Oba",
+        "Obad"
+      ]
+    },
+    {
+      "id": "JON",
+      "name": "Jonah",
+      "aliases": [
+        "JON",
+        "Jonah",
+        "Jnh",
+        "Jon"
+      ]
+    },
+    {
+      "id": "MIC",
+      "name": "Micah",
+      "aliases": [
+        "MIC",
+        "Micah",
+        "Mc",
+        "Mic"
+      ]
+    },
+    {
+      "id": "NAM",
+      "name": "Nahum",
+      "aliases": [
+        "NAM",
+        "Nahum",
+        "Na",
+        "Nah"
+      ]
+    },
+    {
+      "id": "HAB",
+      "name": "Habakkuk",
+      "aliases": [
+        "HAB",
+        "Habakkuk",
+        "Hab",
+        "Hb"
+      ]
+    },
+    {
+      "id": "ZEP",
+      "name": "Zephaniah",
+      "aliases": [
+        "ZEP",
+        "Zephaniah",
+        "Zep",
+        "Zeph",
+        "Zp"
+      ]
+    },
+    {
+      "id": "HAG",
+      "name": "Haggai",
+      "aliases": [
+        "HAG",
+        "Haggai",
+        "Hag",
+        "Hg"
+      ]
+    },
+    {
+      "id": "ZEC",
+      "name": "Zechariah",
+      "aliases": [
+        "ZEC",
+        "Zechariah",
+        "Zc",
+        "Zec",
+        "Zech"
+      ]
+    },
+    {
+      "id": "MAL",
+      "name": "Malachi",
+      "aliases": [
+        "MAL",
+        "Malachi",
+        "Mal",
+        "Ml"
+      ]
+    },
+    {
+      "id": "MAT",
+      "name": "Matthew",
+      "aliases": [
+        "MAT",
+        "Matthew",
+        "Mat",
+        "Matt",
+        "Mt"
+      ]
+    },
+    {
+      "id": "MRK",
+      "name": "Mark",
+      "aliases": [
+        "MRK",
+        "Mark",
+        "Mar",
+        "Mk",
+        "Mr",
+        "Mrk"
+      ]
+    },
+    {
+      "id": "LUK",
+      "name": "Luke",
+      "aliases": [
+        "LUK",
+        "Luke",
+        "Lk",
+        "Luk"
+      ]
+    },
+    {
+      "id": "JHN",
+      "name": "John",
+      "aliases": [
+        "JHN",
+        "John",
+        "Jhn",
+        "Jn",
+        "Joh"
+      ]
+    },
+    {
+      "id": "ACT",
+      "name": "Acts",
+      "aliases": [
+        "ACT",
+        "Acts",
+        "Ac",
+        "Act"
+      ]
+    },
+    {
+      "id": "ROM",
+      "name": "Romans",
+      "aliases": [
+        "ROM",
+        "Romans",
+        "Rm",
+        "Ro",
+        "Rom"
+      ]
+    },
+    {
+      "id": "1CO",
+      "name": "1 Corinthians",
+      "aliases": [
+        "1CO",
+        "1 Corinthians",
+        "1 Co",
+        "1 Cor",
+        "1st Co",
+        "1st Cor",
+        "1st Corinthians",
+        "First Co",
+        "First Cor",
+        "First Corinthians",
+        "I Co",
+        "I Cor",
+        "I Corinthians"
+      ]
+    },
+    {
+      "id": "2CO",
+      "name": "2 Corinthians",
+      "aliases": [
+        "2CO",
+        "2 Corinthians",
+        "2 Co",
+        "2 Cor",
+        "2nd Co",
+        "2nd Cor",
+        "2nd Corinthians",
+        "II Co",
+        "II Cor",
+        "II Corinthians",
+        "Second Co",
+        "Second Cor",
+        "Second Corinthians"
+      ]
+    },
+    {
+      "id": "GAL",
+      "name": "Galatians",
+      "aliases": [
+        "GAL",
+        "Galatians",
+        "Ga",
+        "Gal"
+      ]
+    },
+    {
+      "id": "EPH",
+      "name": "Ephesians",
+      "aliases": [
+        "EPH",
+        "Ephesians",
+        "Eph",
+        "Ephes"
+      ]
+    },
+    {
+      "id": "PHP",
+      "name": "Philippians",
+      "aliases": [
+        "PHP",
+        "Philippians",
+        "Phi",
+        "Phil",
+        "Php",
+        "Pp"
+      ]
+    },
+    {
+      "id": "COL",
+      "name": "Colossians",
+      "aliases": [
+        "COL",
+        "Colossians",
+        "Co",
+        "Col"
+      ]
+    },
+    {
+      "id": "1TH",
+      "name": "1 Thessalonians",
+      "aliases": [
+        "1TH",
+        "1 Thessalonians",
+        "1 Th",
+        "1 The",
+        "1 Thes",
+        "1 Thess",
+        "1st Th",
+        "1st The",
+        "1st Thes",
+        "1st Thess",
+        "1st Thessalonians",
+        "First Th",
+        "First The",
+        "First Thes",
+        "First Thess",
+        "First Thessalonians",
+        "I Th",
+        "I The",
+        "I Thes",
+        "I Thess",
+        "I Thessalonians"
+      ]
+    },
+    {
+      "id": "2TH",
+      "name": "2 Thessalonians",
+      "aliases": [
+        "2TH",
+        "2 Thessalonians",
+        "2 Th",
+        "2 The",
+        "2 Thes",
+        "2 Thess",
+        "2nd Th",
+        "2nd The",
+        "2nd Thes",
+        "2nd Thess",
+        "2nd Thessalonians",
+        "II Th",
+        "II The",
+        "II Thes",
+        "II Thess",
+        "II Thessalonians",
+        "Second Th",
+        "Second The",
+        "Second Thes",
+        "Second Thess",
+        "Second Thessalonians"
+      ]
+    },
+    {
+      "id": "1TI",
+      "name": "1 Timothy",
+      "aliases": [
+        "1TI",
+        "1 Timothy",
+        "1 Ti",
+        "1 Tim",
+        "1st Ti",
+        "1st Tim",
+        "1st Timothy",
+        "First Ti",
+        "First Tim",
+        "First Timothy",
+        "I Ti",
+        "I Tim",
+        "I Timothy"
+      ]
+    },
+    {
+      "id": "2TI",
+      "name": "2 Timothy",
+      "aliases": [
+        "2TI",
+        "2 Timothy",
+        "2 Ti",
+        "2 Tim",
+        "2nd Ti",
+        "2nd Tim",
+        "2nd Timothy",
+        "II Ti",
+        "II Tim",
+        "II Timothy",
+        "Second Ti",
+        "Second Tim",
+        "Second Timothy"
+      ]
+    },
+    {
+      "id": "TIT",
+      "name": "Titus",
+      "aliases": [
+        "TIT",
+        "Titus",
+        "Ti",
+        "Tit"
+      ]
+    },
+    {
+      "id": "PHM",
+      "name": "Philemon",
+      "aliases": [
+        "PHM",
+        "Philemon",
+        "Philem",
+        "Phlm",
+        "Phm",
+        "Pm"
+      ]
+    },
+    {
+      "id": "HEB",
+      "name": "Hebrews",
+      "aliases": [
+        "HEB",
+        "Hebrews",
+        "Heb"
+      ]
+    },
+    {
+      "id": "JAS",
+      "name": "James",
+      "aliases": [
+        "JAS",
+        "James",
+        "Jam",
+        "Jas",
+        "Jm"
+      ]
+    },
+    {
+      "id": "1PE",
+      "name": "1 Peter",
+      "aliases": [
+        "1PE",
+        "1 Peter",
+        "1 P",
+        "1 Pe",
+        "1 Pet",
+        "1 Pt",
+        "1st P",
+        "1st Pe",
+        "1st Pet",
+        "1st Peter",
+        "1st Pt",
+        "First P",
+        "First Pe",
+        "First Pet",
+        "First Peter",
+        "First Pt",
+        "I P",
+        "I Pe",
+        "I Pet",
+        "I Peter",
+        "I Pt"
+      ]
+    },
+    {
+      "id": "2PE",
+      "name": "2 Peter",
+      "aliases": [
+        "2PE",
+        "2 Peter",
+        "2 P",
+        "2 Pe",
+        "2 Pet",
+        "2 Pt",
+        "2nd P",
+        "2nd Pe",
+        "2nd Pet",
+        "2nd Peter",
+        "2nd Pt",
+        "II P",
+        "II Pe",
+        "II Pet",
+        "II Peter",
+        "II Pt",
+        "Second P",
+        "Second Pe",
+        "Second Pet",
+        "Second Peter",
+        "Second Pt"
+      ]
+    },
+    {
+      "id": "1JN",
+      "name": "1 John",
+      "aliases": [
+        "1JN",
+        "1 John",
+        "1 J",
+        "1 Jhn",
+        "1 Jn",
+        "1 Jo",
+        "1 Joh",
+        "1st J",
+        "1st Jhn",
+        "1st Jn",
+        "1st Jo",
+        "1st Joh",
+        "1st John",
+        "First J",
+        "First Jhn",
+        "First Jn",
+        "First Jo",
+        "First Joh",
+        "First John",
+        "I J",
+        "I Jhn",
+        "I Jn",
+        "I Jo",
+        "I Joh",
+        "I John"
+      ]
+    },
+    {
+      "id": "2JN",
+      "name": "2 John",
+      "aliases": [
+        "2JN",
+        "2 John",
+        "2 J",
+        "2 Jhn",
+        "2 Jn",
+        "2 Jo",
+        "2 Joh",
+        "2nd J",
+        "2nd Jhn",
+        "2nd Jn",
+        "2nd Jo",
+        "2nd Joh",
+        "2nd John",
+        "II J",
+        "II Jhn",
+        "II Jn",
+        "II Jo",
+        "II Joh",
+        "II John",
+        "Second J",
+        "Second Jhn",
+        "Second Jn",
+        "Second Jo",
+        "Second Joh",
+        "Second John"
+      ]
+    },
+    {
+      "id": "3JN",
+      "name": "3 John",
+      "aliases": [
+        "3JN",
+        "3 John",
+        "3 J",
+        "3 Jhn",
+        "3 Jn",
+        "3 Jo",
+        "3 Joh",
+        "3rd J",
+        "3rd Jhn",
+        "3rd Jn",
+        "3rd Jo",
+        "3rd Joh",
+        "3rd John",
+        "III J",
+        "III Jhn",
+        "III Jn",
+        "III Jo",
+        "III Joh",
+        "III John",
+        "Third J",
+        "Third Jhn",
+        "Third Jn",
+        "Third Jo",
+        "Third Joh",
+        "Third John"
+      ]
+    },
+    {
+      "id": "JUD",
+      "name": "Jude",
+      "aliases": [
+        "JUD",
+        "Jude",
+        "Jd",
+        "Jud"
+      ]
+    },
+    {
+      "id": "REV",
+      "name": "Revelation",
+      "aliases": [
+        "REV",
+        "Revelation",
+        "Re",
+        "Rev",
+        "The Revelation"
+      ]
+    }
+  ]
+}

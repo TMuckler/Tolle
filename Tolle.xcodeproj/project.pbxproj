@@ -1,0 +1,782 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0166951271A1FB4FBC1E0425 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A91F784A626C821BEE8CCDD /* SettingsView.swift */; };
+		04EF47B0BA84FAD61F9B7632 /* SyncMerge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 472C818C4C41708D8BBD4640 /* SyncMerge.swift */; };
+		04F5E8B04916F330BD35AF7C /* BookSearch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56EA5B9F88DC65B10F92B245 /* BookSearch.swift */; };
+		0B7549B527CCF4AD47C2C041 /* RenderingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7159DD2D73C7931F93FBFB2F /* RenderingTests.swift */; };
+		0C57EDC34976E8899550CF17 /* FootnoteTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C0AD85CB248C5CEB8BE75F9 /* FootnoteTests.swift */; };
+		0F7A9E7B28568D07DFD59244 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5700029520FE9EBDB15B9BB1 /* Assets.xcassets */; };
+		0F943D513042FFB6171759B5 /* PageMeasurerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C00B935055E8534D382731E /* PageMeasurerTests.swift */; };
+		12A650ADD514902E8555FD0F /* NativeSearchField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 855253E82EC8FA774397D1E5 /* NativeSearchField.swift */; };
+		145D898C04CB6DC10AF4DA9D /* WindowBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 023E1EDBFF438FAA4A495A68 /* WindowBridge.swift */; };
+		1551955A9610CE442D4E685C /* scripture-links.js in Resources */ = {isa = PBXBuildFile; fileRef = C2225FA80E15372462E81B4E /* scripture-links.js */; };
+		1A3C414E8D93D3582D2EF7A8 /* ReaderWindowSizing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87072C3442F7115660BC9319 /* ReaderWindowSizing.swift */; };
+		2531A36708C8E6792BDA8CFA /* BibleStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F66D218C82B0911F96E355D /* BibleStore.swift */; };
+		37DDB25AC7BAD1694FC6B33B /* reader.js in Resources */ = {isa = PBXBuildFile; fileRef = 281459BEDF533CDC807686B2 /* reader.js */; };
+		422983E63D5930603186A364 /* ReaderWebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 086820F6DD0CEA8D0D807A75 /* ReaderWebView.swift */; };
+		449725C59CBBB6CE3A41656A /* FileAccess.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFA4E350C308BDF1930B9E53 /* FileAccess.swift */; };
+		4EB9D26567AC43601EBE4397 /* ScripturePopover.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89A5F28A20C400B17C08D735 /* ScripturePopover.swift */; };
+		50B365FC747D3F2E9792CD13 /* SyncFolder.swift in Sources */ = {isa = PBXBuildFile; fileRef = C21D33B046F35ECA468CE7EC /* SyncFolder.swift */; };
+		511E7AEC2E2987EE1ABF7A06 /* TranslationImportTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 622EBD5EA6A89C06986618EC /* TranslationImportTests.swift */; };
+		530FCEA428FBD5393A6DD2FC /* FootnotePopover.swift in Sources */ = {isa = PBXBuildFile; fileRef = 955C3D6898D51C3D60C5083C /* FootnotePopover.swift */; };
+		5473D682A58597B08A5D3D65 /* ImageViewer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44CB84015913213D66393DE6 /* ImageViewer.swift */; };
+		61AB680BCB32B76DCF7CE494 /* BookWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42E8AAA1AC258E15DC3D01F6 /* BookWindow.swift */; };
+		63407D0ADDE6CB36C87272A7 /* XMLTree.swift in Sources */ = {isa = PBXBuildFile; fileRef = 948CB62D7E59D05BB5340C90 /* XMLTree.swift */; };
+		63C44403C592B05BD12FD492 /* SearchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6E9CA0FC33F6F32A6FB916B /* SearchTests.swift */; };
+		65680BAD163B43970A165F0A /* AppearancePopover.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0B7AB62778CAE8BD365DD8A /* AppearancePopover.swift */; };
+		6AF4D52E5B275FF9C3FEC7C4 /* Bookmark.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB009E8997F16A97350AF012 /* Bookmark.swift */; };
+		6F65C0CF2B3AF9F5DD6B2F57 /* ApplicationLifecycle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 702FA3F77441285D61DEE69C /* ApplicationLifecycle.swift */; };
+		781AD50243A92728A19FC07A /* BookArchive.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97C143FEC2651356F80782F1 /* BookArchive.swift */; };
+		79B9BB71A843C1B36FEC30C2 /* ReaderCommands.swift in Sources */ = {isa = PBXBuildFile; fileRef = E00D80BCE4019DDAECD9B81B /* ReaderCommands.swift */; };
+		8550FAE07A6ACDD2BE6D0595 /* ReadingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24094E6986CD2C4D5C5FF420 /* ReadingView.swift */; };
+		8667E989BEF2F1F8EEED9965 /* ScriptureTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D865F5D470494C9146FD11B /* ScriptureTests.swift */; };
+		8EF60F8D8334AA50EA8D9F1E /* Locator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40EB0A72CD5FE811275647EF /* Locator.swift */; };
+		8F22712C79DFCD6C322EF204 /* TolleApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84659141FA15EEAEC897F3D4 /* TolleApp.swift */; };
+		9217EA5D9F2274000E0BEE74 /* LocatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC4430E43DC7CA883AC0F149 /* LocatorTests.swift */; };
+		9CA420A5F38736895FCAF564 /* ZIPFoundation in Frameworks */ = {isa = PBXBuildFile; productRef = D3B1E85CAB37FC83379F292B /* ZIPFoundation */; };
+		9F11DC689988ABAA7E2D9CBE /* ReaderWindowSizingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F581E1F13CD3066636F2E041 /* ReaderWindowSizingTests.swift */; };
+		9F1C96FE084F9FC81E8F77CD /* Footnotes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 233597200A83DC34D4AD2970 /* Footnotes.swift */; };
+		A44316324EF40157E7732A20 /* TranslationLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = E979D36E88E992AAC7830BA4 /* TranslationLibrary.swift */; };
+		AF5114D301E94E4C180B4A42 /* ScriptureScripts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D81E33BC79B05F69CDDB5F1 /* ScriptureScripts.swift */; };
+		BD7CA9B1D719B8A6948E8C49 /* ReaderSidebar.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD5BC2AB1ADAA8321B39A2E4 /* ReaderSidebar.swift */; };
+		BDFCADEB6BF65F4D6A4025B2 /* Appearance.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43E8B2267A51B084FB6164D1 /* Appearance.swift */; };
+		BF7D546430602AE26A3D12A1 /* scripture-matcher.js in Resources */ = {isa = PBXBuildFile; fileRef = A61C8C4F6658DA1AC0294BEE /* scripture-matcher.js */; };
+		C2904344521270B0D9CF973C /* BookSchemeHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD34A7613EE8A2972EFE23F3 /* BookSchemeHandler.swift */; };
+		C44C7E745EF290AE0F53931A /* ScripturePreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = C880E7D6B2525A9B41B94E40 /* ScripturePreferences.swift */; };
+		C494F48802BAC6BB51F527DF /* ScriptureRenderingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7EE962E697792638B322213 /* ScriptureRenderingTests.swift */; };
+		C6C27D27C18931FCC2EA46E8 /* SearchResults.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19404AAC3DFD01BC57DA2B81 /* SearchResults.swift */; };
+		C7C44E2787BAF162B5BB3C41 /* SmokeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F837EE098A3F1B1E50DD12B /* SmokeTests.swift */; };
+		CCEADC644F8DE9D6476BA649 /* EPUBParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCB98B7AEDDF86FBD2200018 /* EPUBParser.swift */; };
+		D0DBFCEFEFDD7957670BBAFC /* SyncTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57BE69345B2AA9D461C6E3DF /* SyncTests.swift */; };
+		D408F70C514FD2A085FBD840 /* ReaderSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04FA33EF48F122A77564940E /* ReaderSession.swift */; };
+		D6B897DC2C74F722F5FCC685 /* EPUBDocument.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE2E62AEC37C23D5FDD12BBF /* EPUBDocument.swift */; };
+		DD0F55FDA679A3ECA8115E87 /* ParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 686EEA340E7FCA4803C27B19 /* ParserTests.swift */; };
+		DDF4D1DB9797ACCCF92CAB70 /* TranslationDocument.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61413AE8CA9103CCD2199EF6 /* TranslationDocument.swift */; };
+		E0B17B53D7C7564319D6E753 /* StateStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 333FEC46F33FF287B5EB4CE1 /* StateStore.swift */; };
+		E94105D20D679348BF9322E2 /* PageMeasurer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22BFFD5A7573D5717FFA1E35 /* PageMeasurer.swift */; };
+		F55E0315FD721D1C2298A725 /* BibleReference.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFF34B3017E42F203A869803 /* BibleReference.swift */; };
+		F56ED853A406CBB4251D469B /* TerminationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85C791C763AEF267A5A1E541 /* TerminationTests.swift */; };
+		F87CDC156E5A48CB8762265D /* Resources in Resources */ = {isa = PBXBuildFile; fileRef = B44A0C920576B1F5462FC420 /* Resources */; };
+		FE77A24559CA4F6D5A7388B6 /* AppIdentity.swift in Sources */ = {isa = PBXBuildFile; fileRef = F35804F45E006B597AF5158D /* AppIdentity.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		85D247871A710D09B35EFAAF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F1F94C30B93FE27E11B87D37 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9A741B08583AB812883C4816;
+			remoteInfo = Tolle;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		023E1EDBFF438FAA4A495A68 /* WindowBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindowBridge.swift; sourceTree = "<group>"; };
+		04FA33EF48F122A77564940E /* ReaderSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaderSession.swift; sourceTree = "<group>"; };
+		086820F6DD0CEA8D0D807A75 /* ReaderWebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaderWebView.swift; sourceTree = "<group>"; };
+		19404AAC3DFD01BC57DA2B81 /* SearchResults.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchResults.swift; sourceTree = "<group>"; };
+		1A91F784A626C821BEE8CCDD /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		22BFFD5A7573D5717FFA1E35 /* PageMeasurer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageMeasurer.swift; sourceTree = "<group>"; };
+		233597200A83DC34D4AD2970 /* Footnotes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Footnotes.swift; sourceTree = "<group>"; };
+		24094E6986CD2C4D5C5FF420 /* ReadingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadingView.swift; sourceTree = "<group>"; };
+		281459BEDF533CDC807686B2 /* reader.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = reader.js; sourceTree = "<group>"; };
+		2C00B935055E8534D382731E /* PageMeasurerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageMeasurerTests.swift; sourceTree = "<group>"; };
+		2D81E33BC79B05F69CDDB5F1 /* ScriptureScripts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScriptureScripts.swift; sourceTree = "<group>"; };
+		2D865F5D470494C9146FD11B /* ScriptureTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScriptureTests.swift; sourceTree = "<group>"; };
+		2F837EE098A3F1B1E50DD12B /* SmokeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmokeTests.swift; sourceTree = "<group>"; };
+		333FEC46F33FF287B5EB4CE1 /* StateStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StateStore.swift; sourceTree = "<group>"; };
+		40EB0A72CD5FE811275647EF /* Locator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Locator.swift; sourceTree = "<group>"; };
+		42E8AAA1AC258E15DC3D01F6 /* BookWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookWindow.swift; sourceTree = "<group>"; };
+		43E8B2267A51B084FB6164D1 /* Appearance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Appearance.swift; sourceTree = "<group>"; };
+		44CB84015913213D66393DE6 /* ImageViewer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageViewer.swift; sourceTree = "<group>"; };
+		451380018857AAEA1313E698 /* TolleTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TolleTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		472C818C4C41708D8BBD4640 /* SyncMerge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyncMerge.swift; sourceTree = "<group>"; };
+		56EA5B9F88DC65B10F92B245 /* BookSearch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookSearch.swift; sourceTree = "<group>"; };
+		5700029520FE9EBDB15B9BB1 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		57BE69345B2AA9D461C6E3DF /* SyncTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyncTests.swift; sourceTree = "<group>"; };
+		61413AE8CA9103CCD2199EF6 /* TranslationDocument.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranslationDocument.swift; sourceTree = "<group>"; };
+		622EBD5EA6A89C06986618EC /* TranslationImportTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranslationImportTests.swift; sourceTree = "<group>"; };
+		686EEA340E7FCA4803C27B19 /* ParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParserTests.swift; sourceTree = "<group>"; };
+		702FA3F77441285D61DEE69C /* ApplicationLifecycle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApplicationLifecycle.swift; sourceTree = "<group>"; };
+		7159DD2D73C7931F93FBFB2F /* RenderingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RenderingTests.swift; sourceTree = "<group>"; };
+		7F66D218C82B0911F96E355D /* BibleStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BibleStore.swift; sourceTree = "<group>"; };
+		84659141FA15EEAEC897F3D4 /* TolleApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TolleApp.swift; sourceTree = "<group>"; };
+		855253E82EC8FA774397D1E5 /* NativeSearchField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeSearchField.swift; sourceTree = "<group>"; };
+		85C791C763AEF267A5A1E541 /* TerminationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TerminationTests.swift; sourceTree = "<group>"; };
+		87072C3442F7115660BC9319 /* ReaderWindowSizing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaderWindowSizing.swift; sourceTree = "<group>"; };
+		89A5F28A20C400B17C08D735 /* ScripturePopover.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScripturePopover.swift; sourceTree = "<group>"; };
+		8C0AD85CB248C5CEB8BE75F9 /* FootnoteTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FootnoteTests.swift; sourceTree = "<group>"; };
+		948CB62D7E59D05BB5340C90 /* XMLTree.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XMLTree.swift; sourceTree = "<group>"; };
+		955C3D6898D51C3D60C5083C /* FootnotePopover.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FootnotePopover.swift; sourceTree = "<group>"; };
+		97C143FEC2651356F80782F1 /* BookArchive.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookArchive.swift; sourceTree = "<group>"; };
+		A61C8C4F6658DA1AC0294BEE /* scripture-matcher.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = "scripture-matcher.js"; sourceTree = "<group>"; };
+		A6E9CA0FC33F6F32A6FB916B /* SearchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchTests.swift; sourceTree = "<group>"; };
+		B0B7AB62778CAE8BD365DD8A /* AppearancePopover.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppearancePopover.swift; sourceTree = "<group>"; };
+		B200C414A4A34707FFCB73CC /* Tolle.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Tolle.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B44A0C920576B1F5462FC420 /* Resources */ = {isa = PBXFileReference; lastKnownFileType = folder; path = Resources; sourceTree = SOURCE_ROOT; };
+		B7EE962E697792638B322213 /* ScriptureRenderingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScriptureRenderingTests.swift; sourceTree = "<group>"; };
+		BCB98B7AEDDF86FBD2200018 /* EPUBParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EPUBParser.swift; sourceTree = "<group>"; };
+		C21D33B046F35ECA468CE7EC /* SyncFolder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyncFolder.swift; sourceTree = "<group>"; };
+		C2225FA80E15372462E81B4E /* scripture-links.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = "scripture-links.js"; sourceTree = "<group>"; };
+		C880E7D6B2525A9B41B94E40 /* ScripturePreferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScripturePreferences.swift; sourceTree = "<group>"; };
+		DFF34B3017E42F203A869803 /* BibleReference.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BibleReference.swift; sourceTree = "<group>"; };
+		E00D80BCE4019DDAECD9B81B /* ReaderCommands.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaderCommands.swift; sourceTree = "<group>"; };
+		E979D36E88E992AAC7830BA4 /* TranslationLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranslationLibrary.swift; sourceTree = "<group>"; };
+		EB009E8997F16A97350AF012 /* Bookmark.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Bookmark.swift; sourceTree = "<group>"; };
+		F35804F45E006B597AF5158D /* AppIdentity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppIdentity.swift; sourceTree = "<group>"; };
+		F581E1F13CD3066636F2E041 /* ReaderWindowSizingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaderWindowSizingTests.swift; sourceTree = "<group>"; };
+		FC4430E43DC7CA883AC0F149 /* LocatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocatorTests.swift; sourceTree = "<group>"; };
+		FD34A7613EE8A2972EFE23F3 /* BookSchemeHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookSchemeHandler.swift; sourceTree = "<group>"; };
+		FD5BC2AB1ADAA8321B39A2E4 /* ReaderSidebar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaderSidebar.swift; sourceTree = "<group>"; };
+		FE2E62AEC37C23D5FDD12BBF /* EPUBDocument.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EPUBDocument.swift; sourceTree = "<group>"; };
+		FFA4E350C308BDF1930B9E53 /* FileAccess.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileAccess.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B19A27514E9445F9E790D840 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9CA420A5F38736895FCAF564 /* ZIPFoundation in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1D7F22B7ED04701ED3690B52 /* Appearance */ = {
+			isa = PBXGroup;
+			children = (
+				43E8B2267A51B084FB6164D1 /* Appearance.swift */,
+				B0B7AB62778CAE8BD365DD8A /* AppearancePopover.swift */,
+			);
+			path = Appearance;
+			sourceTree = "<group>";
+		};
+		1D90E96604533EA01E6BFD97 /* Sync */ = {
+			isa = PBXGroup;
+			children = (
+				C21D33B046F35ECA468CE7EC /* SyncFolder.swift */,
+				472C818C4C41708D8BBD4640 /* SyncMerge.swift */,
+			);
+			path = Sync;
+			sourceTree = "<group>";
+		};
+		30365EA7E6308307B6E707C3 /* TolleTests */ = {
+			isa = PBXGroup;
+			children = (
+				8C0AD85CB248C5CEB8BE75F9 /* FootnoteTests.swift */,
+				FC4430E43DC7CA883AC0F149 /* LocatorTests.swift */,
+				2C00B935055E8534D382731E /* PageMeasurerTests.swift */,
+				686EEA340E7FCA4803C27B19 /* ParserTests.swift */,
+				F581E1F13CD3066636F2E041 /* ReaderWindowSizingTests.swift */,
+				7159DD2D73C7931F93FBFB2F /* RenderingTests.swift */,
+				B7EE962E697792638B322213 /* ScriptureRenderingTests.swift */,
+				2D865F5D470494C9146FD11B /* ScriptureTests.swift */,
+				A6E9CA0FC33F6F32A6FB916B /* SearchTests.swift */,
+				2F837EE098A3F1B1E50DD12B /* SmokeTests.swift */,
+				57BE69345B2AA9D461C6E3DF /* SyncTests.swift */,
+				85C791C763AEF267A5A1E541 /* TerminationTests.swift */,
+				622EBD5EA6A89C06986618EC /* TranslationImportTests.swift */,
+			);
+			path = TolleTests;
+			sourceTree = "<group>";
+		};
+		3605A67DF1A4AF17494DC99B /* Parsing */ = {
+			isa = PBXGroup;
+			children = (
+				97C143FEC2651356F80782F1 /* BookArchive.swift */,
+				BCB98B7AEDDF86FBD2200018 /* EPUBParser.swift */,
+				948CB62D7E59D05BB5340C90 /* XMLTree.swift */,
+			);
+			path = Parsing;
+			sourceTree = "<group>";
+		};
+		374B5D71A565310760D3A090 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B200C414A4A34707FFCB73CC /* Tolle.app */,
+				451380018857AAEA1313E698 /* TolleTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		44180025E4376AA19E823030 /* Rendering */ = {
+			isa = PBXGroup;
+			children = (
+				FD34A7613EE8A2972EFE23F3 /* BookSchemeHandler.swift */,
+				086820F6DD0CEA8D0D807A75 /* ReaderWebView.swift */,
+			);
+			path = Rendering;
+			sourceTree = "<group>";
+		};
+		5FC65580EC02C83B5A2A4D26 /* Scripture */ = {
+			isa = PBXGroup;
+			children = (
+				DFF34B3017E42F203A869803 /* BibleReference.swift */,
+				7F66D218C82B0911F96E355D /* BibleStore.swift */,
+				89A5F28A20C400B17C08D735 /* ScripturePopover.swift */,
+				C880E7D6B2525A9B41B94E40 /* ScripturePreferences.swift */,
+				2D81E33BC79B05F69CDDB5F1 /* ScriptureScripts.swift */,
+				61413AE8CA9103CCD2199EF6 /* TranslationDocument.swift */,
+				E979D36E88E992AAC7830BA4 /* TranslationLibrary.swift */,
+			);
+			path = Scripture;
+			sourceTree = "<group>";
+		};
+		871891047D054F12ED9AD325 /* Tolle */ = {
+			isa = PBXGroup;
+			children = (
+				F35804F45E006B597AF5158D /* AppIdentity.swift */,
+				84659141FA15EEAEC897F3D4 /* TolleApp.swift */,
+				1D7F22B7ED04701ED3690B52 /* Appearance */,
+				D539E363162978B1560ACDCE /* Bookmarks */,
+				F582D06E6D8E69BFDC9A81EC /* Notes */,
+				3605A67DF1A4AF17494DC99B /* Parsing */,
+				FDFC86466C36FE63FD794CA2 /* Reading */,
+				44180025E4376AA19E823030 /* Rendering */,
+				5FC65580EC02C83B5A2A4D26 /* Scripture */,
+				DCB26CF6457749A955531C5E /* Search */,
+				1D90E96604533EA01E6BFD97 /* Sync */,
+				EAD9A744227781E1321732BC /* UI */,
+			);
+			path = Tolle;
+			sourceTree = "<group>";
+		};
+		8C908A4336BB5CCC303DC876 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				5700029520FE9EBDB15B9BB1 /* Assets.xcassets */,
+				281459BEDF533CDC807686B2 /* reader.js */,
+				C2225FA80E15372462E81B4E /* scripture-links.js */,
+				A61C8C4F6658DA1AC0294BEE /* scripture-matcher.js */,
+			);
+			name = Resources;
+			path = Tolle/Resources;
+			sourceTree = "<group>";
+		};
+		C53911C3A7CCA2771EDE99E3 = {
+			isa = PBXGroup;
+			children = (
+				B44A0C920576B1F5462FC420 /* Resources */,
+				8C908A4336BB5CCC303DC876 /* Resources */,
+				871891047D054F12ED9AD325 /* Tolle */,
+				30365EA7E6308307B6E707C3 /* TolleTests */,
+				374B5D71A565310760D3A090 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D539E363162978B1560ACDCE /* Bookmarks */ = {
+			isa = PBXGroup;
+			children = (
+				EB009E8997F16A97350AF012 /* Bookmark.swift */,
+			);
+			path = Bookmarks;
+			sourceTree = "<group>";
+		};
+		DCB26CF6457749A955531C5E /* Search */ = {
+			isa = PBXGroup;
+			children = (
+				56EA5B9F88DC65B10F92B245 /* BookSearch.swift */,
+				855253E82EC8FA774397D1E5 /* NativeSearchField.swift */,
+				19404AAC3DFD01BC57DA2B81 /* SearchResults.swift */,
+			);
+			path = Search;
+			sourceTree = "<group>";
+		};
+		EAD9A744227781E1321732BC /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				702FA3F77441285D61DEE69C /* ApplicationLifecycle.swift */,
+				42E8AAA1AC258E15DC3D01F6 /* BookWindow.swift */,
+				44CB84015913213D66393DE6 /* ImageViewer.swift */,
+				E00D80BCE4019DDAECD9B81B /* ReaderCommands.swift */,
+				FD5BC2AB1ADAA8321B39A2E4 /* ReaderSidebar.swift */,
+				87072C3442F7115660BC9319 /* ReaderWindowSizing.swift */,
+				24094E6986CD2C4D5C5FF420 /* ReadingView.swift */,
+				1A91F784A626C821BEE8CCDD /* SettingsView.swift */,
+				023E1EDBFF438FAA4A495A68 /* WindowBridge.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		F582D06E6D8E69BFDC9A81EC /* Notes */ = {
+			isa = PBXGroup;
+			children = (
+				955C3D6898D51C3D60C5083C /* FootnotePopover.swift */,
+				233597200A83DC34D4AD2970 /* Footnotes.swift */,
+			);
+			path = Notes;
+			sourceTree = "<group>";
+		};
+		FDFC86466C36FE63FD794CA2 /* Reading */ = {
+			isa = PBXGroup;
+			children = (
+				FE2E62AEC37C23D5FDD12BBF /* EPUBDocument.swift */,
+				FFA4E350C308BDF1930B9E53 /* FileAccess.swift */,
+				40EB0A72CD5FE811275647EF /* Locator.swift */,
+				22BFFD5A7573D5717FFA1E35 /* PageMeasurer.swift */,
+				04FA33EF48F122A77564940E /* ReaderSession.swift */,
+				333FEC46F33FF287B5EB4CE1 /* StateStore.swift */,
+			);
+			path = Reading;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4F9F2F2B4E77649E6227B617 /* TolleTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5979DE2F406B00FCE8FC6832 /* Build configuration list for PBXNativeTarget "TolleTests" */;
+			buildPhases = (
+				1A1CCB48DF7FC678E5FA3282 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9F11873E7F5A43CA00C4163E /* PBXTargetDependency */,
+			);
+			name = TolleTests;
+			packageProductDependencies = (
+			);
+			productName = TolleTests;
+			productReference = 451380018857AAEA1313E698 /* TolleTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		9A741B08583AB812883C4816 /* Tolle */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E54D6AA293B0E61254FD39BB /* Build configuration list for PBXNativeTarget "Tolle" */;
+			buildPhases = (
+				E7167891B1E25DF33B0AAC00 /* Build Bible Verse Index */,
+				586321C92AFF530B22E61FCB /* Sources */,
+				05C9EA102CC0A3BE0F911CB3 /* Resources */,
+				B19A27514E9445F9E790D840 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Tolle;
+			packageProductDependencies = (
+				D3B1E85CAB37FC83379F292B /* ZIPFoundation */,
+			);
+			productName = Tolle;
+			productReference = B200C414A4A34707FFCB73CC /* Tolle.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F1F94C30B93FE27E11B87D37 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					4F9F2F2B4E77649E6227B617 = {
+						ProvisioningStyle = Automatic;
+					};
+					9A741B08583AB812883C4816 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = AE28E012650B6223F47C01D6 /* Build configuration list for PBXProject "Tolle" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = C53911C3A7CCA2771EDE99E3;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				470BC7A1C31256DCACC005EC /* XCRemoteSwiftPackageReference "ZIPFoundation" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 374B5D71A565310760D3A090 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9A741B08583AB812883C4816 /* Tolle */,
+				4F9F2F2B4E77649E6227B617 /* TolleTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		05C9EA102CC0A3BE0F911CB3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0F7A9E7B28568D07DFD59244 /* Assets.xcassets in Resources */,
+				F87CDC156E5A48CB8762265D /* Resources in Resources */,
+				37DDB25AC7BAD1694FC6B33B /* reader.js in Resources */,
+				1551955A9610CE442D4E685C /* scripture-links.js in Resources */,
+				BF7D546430602AE26A3D12A1 /* scripture-matcher.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		E7167891B1E25DF33B0AAC00 /* Build Bible Verse Index */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"$(SRCROOT)/Resources/Bibles/KJV.json",
+				"$(SRCROOT)/Resources/Bibles/BSB.json",
+				"$(SRCROOT)/Scripts/generate-bible-index.py",
+				"$(SRCROOT)/Resources/BibleBooks.json",
+			);
+			name = "Build Bible Verse Index";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(SRCROOT)/Resources/BibleVerseIndex.json",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "python3 \"$SRCROOT/Scripts/generate-bible-index.py\"";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1A1CCB48DF7FC678E5FA3282 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0C57EDC34976E8899550CF17 /* FootnoteTests.swift in Sources */,
+				9217EA5D9F2274000E0BEE74 /* LocatorTests.swift in Sources */,
+				0F943D513042FFB6171759B5 /* PageMeasurerTests.swift in Sources */,
+				DD0F55FDA679A3ECA8115E87 /* ParserTests.swift in Sources */,
+				9F11DC689988ABAA7E2D9CBE /* ReaderWindowSizingTests.swift in Sources */,
+				0B7549B527CCF4AD47C2C041 /* RenderingTests.swift in Sources */,
+				C494F48802BAC6BB51F527DF /* ScriptureRenderingTests.swift in Sources */,
+				8667E989BEF2F1F8EEED9965 /* ScriptureTests.swift in Sources */,
+				63C44403C592B05BD12FD492 /* SearchTests.swift in Sources */,
+				C7C44E2787BAF162B5BB3C41 /* SmokeTests.swift in Sources */,
+				D0DBFCEFEFDD7957670BBAFC /* SyncTests.swift in Sources */,
+				F56ED853A406CBB4251D469B /* TerminationTests.swift in Sources */,
+				511E7AEC2E2987EE1ABF7A06 /* TranslationImportTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		586321C92AFF530B22E61FCB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FE77A24559CA4F6D5A7388B6 /* AppIdentity.swift in Sources */,
+				BDFCADEB6BF65F4D6A4025B2 /* Appearance.swift in Sources */,
+				65680BAD163B43970A165F0A /* AppearancePopover.swift in Sources */,
+				6F65C0CF2B3AF9F5DD6B2F57 /* ApplicationLifecycle.swift in Sources */,
+				F55E0315FD721D1C2298A725 /* BibleReference.swift in Sources */,
+				2531A36708C8E6792BDA8CFA /* BibleStore.swift in Sources */,
+				781AD50243A92728A19FC07A /* BookArchive.swift in Sources */,
+				C2904344521270B0D9CF973C /* BookSchemeHandler.swift in Sources */,
+				04F5E8B04916F330BD35AF7C /* BookSearch.swift in Sources */,
+				61AB680BCB32B76DCF7CE494 /* BookWindow.swift in Sources */,
+				6AF4D52E5B275FF9C3FEC7C4 /* Bookmark.swift in Sources */,
+				D6B897DC2C74F722F5FCC685 /* EPUBDocument.swift in Sources */,
+				CCEADC644F8DE9D6476BA649 /* EPUBParser.swift in Sources */,
+				449725C59CBBB6CE3A41656A /* FileAccess.swift in Sources */,
+				530FCEA428FBD5393A6DD2FC /* FootnotePopover.swift in Sources */,
+				9F1C96FE084F9FC81E8F77CD /* Footnotes.swift in Sources */,
+				5473D682A58597B08A5D3D65 /* ImageViewer.swift in Sources */,
+				8EF60F8D8334AA50EA8D9F1E /* Locator.swift in Sources */,
+				12A650ADD514902E8555FD0F /* NativeSearchField.swift in Sources */,
+				E94105D20D679348BF9322E2 /* PageMeasurer.swift in Sources */,
+				79B9BB71A843C1B36FEC30C2 /* ReaderCommands.swift in Sources */,
+				D408F70C514FD2A085FBD840 /* ReaderSession.swift in Sources */,
+				BD7CA9B1D719B8A6948E8C49 /* ReaderSidebar.swift in Sources */,
+				422983E63D5930603186A364 /* ReaderWebView.swift in Sources */,
+				1A3C414E8D93D3582D2EF7A8 /* ReaderWindowSizing.swift in Sources */,
+				8550FAE07A6ACDD2BE6D0595 /* ReadingView.swift in Sources */,
+				4EB9D26567AC43601EBE4397 /* ScripturePopover.swift in Sources */,
+				C44C7E745EF290AE0F53931A /* ScripturePreferences.swift in Sources */,
+				AF5114D301E94E4C180B4A42 /* ScriptureScripts.swift in Sources */,
+				C6C27D27C18931FCC2EA46E8 /* SearchResults.swift in Sources */,
+				0166951271A1FB4FBC1E0425 /* SettingsView.swift in Sources */,
+				E0B17B53D7C7564319D6E753 /* StateStore.swift in Sources */,
+				50B365FC747D3F2E9792CD13 /* SyncFolder.swift in Sources */,
+				04EF47B0BA84FAD61F9B7632 /* SyncMerge.swift in Sources */,
+				8F22712C79DFCD6C322EF204 /* TolleApp.swift in Sources */,
+				DDF4D1DB9797ACCCF92CAB70 /* TranslationDocument.swift in Sources */,
+				A44316324EF40157E7732A20 /* TranslationLibrary.swift in Sources */,
+				145D898C04CB6DC10AF4DA9D /* WindowBridge.swift in Sources */,
+				63407D0ADDE6CB36C87272A7 /* XMLTree.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		9F11873E7F5A43CA00C4163E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9A741B08583AB812883C4816 /* Tolle */;
+			targetProxy = 85D247871A710D09B35EFAAF /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		00FB1C56740E4396EA95B3F8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tmuckler.TolleTests;
+				PRODUCT_NAME = TolleTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Tolle.app/Contents/MacOS/Tolle";
+			};
+			name = Debug;
+		};
+		0D544B68E247CE89AC6C9324 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tmuckler.TolleTests;
+				PRODUCT_NAME = TolleTests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Tolle.app/Contents/MacOS/Tolle";
+			};
+			name = Release;
+		};
+		129033128987220198D60D5A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = Tolle;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		3EA807CB96FFA88956398B79 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Tolle/Tolle.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Tolle/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tmuckler.Tolle;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		476A1C4E47D5D03E8C2E3F36 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Tolle/Tolle.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Tolle/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tmuckler.Tolle;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		5B98010982E0CB032E1E2020 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = Tolle;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5979DE2F406B00FCE8FC6832 /* Build configuration list for PBXNativeTarget "TolleTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00FB1C56740E4396EA95B3F8 /* Debug */,
+				0D544B68E247CE89AC6C9324 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AE28E012650B6223F47C01D6 /* Build configuration list for PBXProject "Tolle" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5B98010982E0CB032E1E2020 /* Debug */,
+				129033128987220198D60D5A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E54D6AA293B0E61254FD39BB /* Build configuration list for PBXNativeTarget "Tolle" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3EA807CB96FFA88956398B79 /* Debug */,
+				476A1C4E47D5D03E8C2E3F36 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		470BC7A1C31256DCACC005EC /* XCRemoteSwiftPackageReference "ZIPFoundation" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/weichsel/ZIPFoundation.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.9.20;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		D3B1E85CAB37FC83379F292B /* ZIPFoundation */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 470BC7A1C31256DCACC005EC /* XCRemoteSwiftPackageReference "ZIPFoundation" */;
+			productName = ZIPFoundation;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = F1F94C30B93FE27E11B87D37 /* Project object */;
+}
